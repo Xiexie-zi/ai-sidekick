@@ -1,0 +1,11 @@
+node_modules/
+dist-electron/
+dist-renderer/
+dist-app/
+release/
+*.log
+.env
+*.exe
+*.blockmap
+builder-debug.yml
+CODE_WIKI.md
