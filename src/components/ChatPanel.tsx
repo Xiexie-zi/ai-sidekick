@@ -31,9 +31,12 @@ export default function ChatPanel() {
   const messagesEndRef = useRef<HTMLDivElement>(null)
   const inputRef = useRef<HTMLTextAreaElement>(null)
 
-  // 自动滚动到底部
+  // 自动滚动到底部（即时定位，不产生动画）
   useEffect(() => {
-    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' })
+    const el = messagesEndRef.current
+    if (el) {
+      el.scrollIntoView({ block: 'end' })
+    }
   }, [messages])
 
   // 发送消息

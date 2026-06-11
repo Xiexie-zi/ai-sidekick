@@ -222,6 +222,9 @@ export default function SettingsPanel() {
                   <option key={m} value={m}>{m}</option>
                 )) || <option value={defaultModel}>{defaultModel}</option>}
               </select>
+              <span style={{ fontSize: '11px', color: 'var(--text-muted)', marginTop: '4px', display: 'block' }}>
+                ⓘ 设置新建对话时默认使用的大语言模型，已存在的历史对话不受此变更影响
+              </span>
             </div>
           </div>
         )}
@@ -246,13 +249,13 @@ export default function SettingsPanel() {
             <div className="settings-section-title" style={{ marginTop: '16px' }}>外观</div>
             <div className="settings-field">
               <label className="settings-label">
-                窗口透明度: {Math.round(opacity * 100)}%
+                窗口不透明度: {Math.round(opacity * 100)}%
               </label>
               <div className="settings-slider-row">
                 <input
                   className="settings-slider"
                   type="range"
-                  min="50"
+                  min="0"
                   max="100"
                   value={Math.round(opacity * 100)}
                   onChange={(e) => setOpacity(Number(e.target.value) / 100)}
@@ -261,6 +264,9 @@ export default function SettingsPanel() {
                   {Math.round(opacity * 100)}%
                 </span>
               </div>
+              <span style={{ fontSize: '11px', color: 'var(--text-muted)', marginTop: '4px', display: 'block' }}>
+                100% = 完全不透明，0% = 完全透明
+              </span>
             </div>
             <div className="settings-toggle">
               <span className="settings-toggle-label">始终置顶</span>
