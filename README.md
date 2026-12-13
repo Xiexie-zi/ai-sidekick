@@ -1,9 +1,10 @@
-﻿# ⚡ AI Sidekick
+# ⚡ AI Sidekick
 
 <div align="center">
 
 **智能侧边栏助手 — 进程感知的 AI 桌面应用**
 
+[![Status](https://img.shields.io/badge/Status-Archived%20%2F%20Unmaintained-orange.svg)](#)
 [![Electron](https://img.shields.io/badge/Electron-31.x-47848F?logo=electron)](https://www.electronjs.org/)
 [![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript)](https://www.typescriptlang.org/)
@@ -13,6 +14,14 @@
 </div>
 
 ---
+
+> [!IMPORTANT]
+> **项目状态说明（已停止维护）**
+>
+> 本项目是作者早期探索 AI 桌面应用时的作品，目前已**停止维护与更新**，仅作为开源归档与学习参考保留。
+>
+> - 仓库不再跟进新功能开发、依赖升级或日常 Issue 修复。
+> - 欢迎自由浏览源码、Fork 或基于 MIT 协议进行二次开发。
 
 ## 📖 简介
 
@@ -77,7 +86,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/Scorpionya/ai-sidekick.git
+git clone https://github.com/Xiexie-zi/ai-sidekick.git
 cd ai-sidekick
 
 # 安装依赖
@@ -89,6 +98,8 @@ npm run dev
 # 打包为 Windows 安装程序
 npm run dist:win
 ```
+
+> **提示**：仓库根目录的 `.npmrc` 配置了 `npmmirror.com` 用于加速 Electron 二进制下载；如果你位于海外网络环境或不需要国内镜像，可自行删除或修改 `.npmrc`。
 
 ---
 
@@ -186,9 +197,9 @@ ai-sidekick/
 
 ---
 
-## 🤝 贡献
+## 📌 维护状态与二次开发
 
-欢迎提交 Issue 和 Pull Request！
+本项目为作者早期的 AI 探索作品，已停止维护与更新，不再受理新的 Issue 或 Pull Request。以下开发命令与扩展步骤仅作为源码阅读及 Fork 二次开发参考：
 
 ```bash
 # 开发流程
@@ -208,4 +219,4 @@ npm run dist:win     # 打包 Windows 安装程序
 
 ## 📄 License
 
-[MIT](LICENSE) © AI Sidekick
+[MIT](LICENSE) © 2026 Xiexie-zi

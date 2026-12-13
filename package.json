@@ -2,7 +2,16 @@
   "name": "ai-sidekick",
   "version": "0.2.5",
   "description": "AI Sidekick — 感知进程的智能侧边栏助手",
-  "author": "AI Sidekick",
+  "author": "Xiexie-zi",
+  "license": "MIT",
+  "homepage": "https://github.com/Xiexie-zi/ai-sidekick#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xiexie-zi/ai-sidekick.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Xiexie-zi/ai-sidekick/issues"
+  },
   "main": "dist-electron/main.js",
   "scripts": {
     "dev": "concurrently \"npm run dev:renderer\" \"npm run dev:electron\"",

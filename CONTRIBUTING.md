@@ -1,16 +1,19 @@
-﻿# 贡献指南
+# 贡献指南
 
-感谢你对 AI Sidekick 的关注！欢迎通过 Issue 和 Pull Request 参与贡献。
+> [!IMPORTANT]
+> **项目归档说明**：本项目是作者早期的 AI 作品，目前已**停止维护与更新**，不再接受新的 Pull Request 或 Issue 处理。以下内容仅作为基于 Fork 进行二次开发时的工程参考保留。
+
+感谢你对 AI Sidekick 的关注！
 
 ## 开始之前
 
-1. 先搜索 [已有 Issue](https://github.com/Scorpionya/ai-sidekick/issues)，确认你的问题或想法没有被提出过
-2. 对于新功能，建议先开 Issue 讨论设计方案，避免做了无用功
+1. 先搜索 [已有 Issue](https://github.com/Xiexie-zi/ai-sidekick/issues)，确认你的问题或想法是否已被记录
+2. 如需继续扩展功能，建议直接 Fork 本仓库并在你自己的分支中进行维护
 
 ## 开发设置
 
 ```bash
-git clone https://github.com/Scorpionya/ai-sidekick.git
+git clone https://github.com/Xiexie-zi/ai-sidekick.git
 cd ai-sidekick
 npm install
 npm run dev

@@ -5,7 +5,10 @@ dist-app/
 release/
 *.log
 .env
+.env.*
 *.exe
 *.blockmap
 builder-debug.yml
 CODE_WIKI.md
+.DS_Store
+Thumbs.db
