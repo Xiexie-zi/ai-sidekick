@@ -69,7 +69,7 @@ const store = new Store<AppConfig>({
     defaultProvider: 'openai',
     ollamaBaseUrl: 'http://localhost:11434',
     kimiBaseUrl: 'https://api.moonshot.cn/v1',
-    deepseekBaseUrl: 'https://api.deepseek.com',
+    deepseekBaseUrl: 'https://api.deepseek.com/v1',
     theme: 'dark',
     opacity: 0.95,
     alwaysOnTop: true,
